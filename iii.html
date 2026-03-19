@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 75, 110, 0.2);
+            max-width: 400px;
+        }
+        h1 { color: #ff4d6d; margin-bottom: 10px; }
+        p { color: #594d5b; font-size: 1.1rem; }
+        .buttons { margin-top: 30px; position: relative; }
+        
+        button {
+            padding: 12px 25px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        #yesBtn { background-color: #ff4d6d; color: white; margin-right: 10px; }
+        #noBtn { background-color: #adb5bd; color: white; position: absolute; }
+        
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="mainCard">
+        <h1 id="headerText">I have a question...</h1>
+        <p id="subText">Every moment with you is my favorite memory. Do you love me? if yes, then why did you left me alone when i was crying the whole night, accha leave it, Will you make me the luckiest person and be mine?</mera cutu sa baccha,>
+        
+        <div class="buttons">
+            <button id="yesBtn" onclick="celebrate()">Yes!</button>
+            <button id="noBtn" onmouseover="moveButton()">No</button>
+        </div>
+    </div>
+
+    <script>
+        function moveButton() {
+            const btn = document.getElementById('noBtn');
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            
+            btn.style.position = 'fixed';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+
+        function celebrate() {
+            document.getElementById('headerText').innerHTML = "❤️ Yay! ❤️";
+            document.getElementById('subText').innerHTML = "You just made my entire year. i hope i dont see you leaving me in any situation, coz you have already promised me that you wont leave me in any situation, i hope for that, i love you, and ha dvance eid mubarak";
+            document.getElementById('yesBtn').classList.add('hidden');
+            document.getElementById('noBtn').classList.add('hidden');
+            
+            // Simple confetti effect placeholder
+            document.body.style.backgroundColor = "#ffccd5";
+        }
+    </script>
+</body>
+</html>
